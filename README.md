@@ -1,6 +1,6 @@
 # Cloud Computing Technology Website
 
-**Live Website:** To be added after GitHub Pages deployment.
+**Live Website:** https://saranv-007.github.io/cloud-computing-website/
 
 ## Project Overview
 
